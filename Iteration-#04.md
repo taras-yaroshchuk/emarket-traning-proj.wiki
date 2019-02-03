@@ -6,4 +6,4 @@ Main task: connect to database from java.
 1. Create service which will use product repository class from #3
 1. Refactor returning of hardcoded products in ProductsController. Now it should use Service service class from #4
 
-**Iteration expected result: created mapping for http-get request, which will return all products, stored in database.**
+**Iteration expected result:home page now should show not hardcoded Product, but rows from DB.**
