@@ -6,6 +6,7 @@ Main task: extend database and webpage
 1. Add repository for fetching categories
 1. Add controller and service for working with categories. You could use [POSTMAN](https://www.getpostman.com/) for testing your local API.
 1. On the home page replace product list with categories list
+1. Read abount [naming patterns for urls in REST](http://www.restapitutorial.ru/lessons/restfulresourcenaming.html)
 1. Add ability to load and display products in category. They should be displayed next to categories.
 
 
