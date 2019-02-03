@@ -1,8 +1,8 @@
-Main task: prettify the home page
+[UI and unit test]
+Main task: add test
 
-1. Download Bootstrap
-1. Include it to the home page
-1. Use bootstrap grid system.
-1. If default theme doesn't fit's your expectation - please, look for botswatch themes and use them.
+1. Read about tests. [example1](https://habr.com/ru/post/336030/) [example2](https://habr.com/ru/company/jugru/blog/323920/)
+1. Add unit test for you application using JUnit.
+1. Mock you Repositories when it's needed using Mockito. 
 
-**Iteration expected result: new appearance of the home page.**
+**Iteration expected result: code is covered by unit test.**
